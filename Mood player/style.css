@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  transition: background 0.5s ease;
+  color: rgb(64, 72, 76);
+  background: linear-gradient(to right, #000000, #434343);
+}
+
+.container {
+  padding: 50px 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.buttons button:hover {
+  transform: scale(1.1);
+}
+
+audio {
+  margin-top: 30px;
+  width: 80%;
+  max-width: 400px;
+}
+
+#quote {
+  font-style: italic;
+  margin-top: 20px;
+  font-size: 1.2rem;
+}
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+body {
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientFlow 10s ease infinite;
+  transition: background 0.5s ease;
+}
+
